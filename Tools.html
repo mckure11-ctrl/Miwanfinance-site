@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Miwan Finance Company | Tools</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HERO (SHARED ACROSS PAGES) ================= -->
+<header class="hero">
+  <div class="hero-flex">
+    <div class="hero-left">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="hero-logo-big">
+    </div>
+
+    <div class="hero-right">
+      <h1>Miwan Finance</h1>
+      <p>Simple, transparent and flexible finance solutions for Papua New Guineans. Our Clients, Our Treasure</p>
+
+      <div class="hero-buttons">
+        <a href="products.html" class="btn primary">View Loan Types</a>
+        <a href="apply.html" class="btn secondary">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAVIGATION (SHARED) ================= -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="nav-logo-img">
+      <span>Miwan Finance</span>
+    </div>
+
+    <!-- Mobile menu toggle -->
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <!-- Navigation links -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Loan Types</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="tools.html" class="active">Tools</a>
+      <a href="contact.html">Contact</a>
+      <a href="apply.html">Apply</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  const body = document.body;
+
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    body.classList.toggle('nav-open');
+  });
+</script>
+
+<!-- ================= PAGE CONTENT ================= -->
+<div class="page-wrapper">
+  <div class="card-page">
+
+    <section>
+      <h2>Client Tools</h2>
+      <p>
+        Estimate your repayments and find answers to common questions before you apply with Miwan Finance.
+      </p>
+    </section>
+
+    <!-- LOAN CALCULATOR -->
+    <section id="calculator">
+      <h2>Loan Calculator (Estimate)</h2>
+      <p>Use this simple tool to estimate your monthly repayment before applying.</p>
+
+      <div class="two-col">
+        <div>
+          <label for="loan-amount">Loan Amount (K):</label>
+          <input type="number" id="loan-amount" placeholder="e.g. 5000">
+
+          <label for="interest-rate">Annual Interest Rate (%):</label>
+          <input type="number" id="interest-rate" placeholder="e.g. 18">
+
+          <label for="loan-years">Term (years):</label>
+          <input type="number" id="loan-years" placeholder="e.g. 2">
+
+          <button type="button" onclick="calculateLoan()">Calculate</button>
+        </div>
+
+        <div>
+          <h3>Result</h3>
+          <p id="loan-result">Enter values and click Calculate.</p>
+          <p class="note">
+            * This is a guide only. Actual repayments will be confirmed in your loan contract.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <strong>Who can apply for a loan?</strong>
+        <span>Salary earners, small business owners and other eligible clients who meet our assessment criteria.</span>
+      </div>
+
+      <div class="faq-item">
+        <strong>What documents do I need?</strong>
+        <span>Typically: valid ID, recent payslips, employment letter or business registration, and bank statements where required.</span>
+      </div>
+
+      <div class="faq-item">
+        <strong>How long does approval take?</strong>
+        <span>For many clients, a decision can be made within a few working days, depending on documents and assessment.</span>
+      </div>
+
+      <div class="faq-item">
+        <strong>Can I repay my loan early?</strong>
+        <span>Early repayment may be possible. Please speak with our team to understand any conditions that may apply.</span>
+      </div>
+
+      <div class="faq-item">
+        <strong>Do you share my information?</strong>
+        <span>We treat client information confidentially and use it only for assessment and account management, in line with our policies.</span>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Miwan Finance Company. All rights reserved.
+</footer>
+
+<!-- ================= LOAN CALCULATOR SCRIPT ================= -->
+<script>
+  function calculateLoan() {
+    const amountInput = document.getElementById('loan-amount');
+    const rateInput = document.getElementById('interest-rate');
+    const yearsInput = document.getElementById('loan-years');
+    const resultEl = document.getElementById('loan-result');
+
+    const principal = parseFloat(amountInput.value);
+    const annualRate = parseFloat(rateInput.value);
+    const years = parseFloat(yearsInput.value);
+
+    if (isNaN(principal) || isNaN(annualRate) || isNaN(years) ||
+        principal <= 0 || annualRate <= 0 || years <= 0) {
+      resultEl.textContent = "Please enter valid positive numbers for all fields.";
+      return;
+    }
+
+    const monthlyRate = (annualRate / 100) / 12;
+    const numberOfPayments = years * 12;
+
+    // Amortisation formula: M = P * r * (1+r)^n / ((1+r)^n - 1)
+    const x = Math.pow(1 + monthlyRate, numberOfPayments);
+    const monthlyPayment = principal * monthlyRate * x / (x - 1);
+
+    if (!isFinite(monthlyPayment)) {
+      resultEl.textContent = "Please check your inputs. Something went wrong with the calculation.";
+      return;
+    }
+
+    const rounded = monthlyPayment.toFixed(2);
+    resultEl.textContent = `Estimated monthly repayment: K${rounded}`;
+  }
+</script>
+
+</body>
+</html>
+
+
+

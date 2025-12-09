@@ -1,0 +1,364 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Miwan Finance Company | Loan Application</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="sub-hero">
+  <h1>Loan Application Form</h1>
+  <p>One-Off (Fortnight Deduction)</p>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="nav-logo-img">
+      <span></span>
+    </div>
+
+    <!-- Mobile menu toggle -->
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <!-- Navigation links -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Loan Types</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="tools.html">Tools</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  const body = document.body;
+
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    body.classList.toggle('nav-open');
+  });
+</script>
+
+
+<div class="page-wrapper">
+  <div class="card-page">
+
+    <!-- Application options -->
+    <section class="application-options">
+      <h2>How Would You Like to Apply?</h2>
+      <p>You can fill in the loan form online or download a blank form and bring it to our office.</p>
+
+      <div class="apply-buttons">
+        <!-- Option A: Online -->
+        <a href="#start-form" class="btn primary">Fill Form Online</a>
+
+        <!-- Option B: Download blank PDF (make sure the file exists in /files/) -->
+        <a href="files/Miwan-Loan-Application-OneOff.pdf" download class="btn secondary">
+          Download Blank Form (PDF)
+        </a>
+      </div>
+    </section>
+
+    <!-- Progress bar + step labels -->
+    <div class="step-indicator">
+      <div class="progress-bar-outer">
+        <div class="progress-bar-inner" id="progressBar"></div>
+      </div>
+      <div class="step-labels">
+        <span class="current">Step 1: Loan & Personal</span>
+        <span>Step 2: Employment & Bank</span>
+        <span>Step 3: Repayment</span>
+        <span>Step 4: Declaration & Submit</span>
+      </div>
+    </div>
+
+    <!-- Confirmation message (hidden at first) -->
+    <div id="confirmation" class="confirmation hidden">
+      <h2>Application Submitted</h2>
+      <p>
+        Thank you for submitting your loan application to Miwan Finance.
+        Our team will review your details and contact you using the phone number or email provided.
+      </p>
+    </div>
+
+    <!-- Form + right-hand requirements panel -->
+    <div class="apply-layout">
+
+      <!-- Multi-step loan form (left side) -->
+      <form class="loan-form" id="start-form">
+
+        <!-- STEP 1 -->
+        <div class="form-step active">
+          <h2>Step 1: Personal Loan Details</h2>
+
+          <label>Purpose of the Loan:</label>
+          <input type="text" placeholder="Specify purpose" required>
+
+          <label>Amount Applied (K):</label>
+          <input type="number" id="amountApplied" placeholder="Enter amount" required>
+
+          <p class="note">* Interest rate will auto-display based on loan amount.</p>
+          <p id="interestRateDisplay" class="note"></p>
+
+          <h2>Personal Information</h2>
+
+          <label>First Name:</label>
+          <input type="text" required>
+
+          <label>Surname:</label>
+          <input type="text" required>
+
+          <label>Other Name:</label>
+          <input type="text">
+
+          <div class="two-col">
+            <div>
+              <label>Date of Birth:</label>
+              <input type="date" required>
+            </div>
+            <div>
+              <label>Age (Years):</label>
+              <input type="number" required>
+            </div>
+          </div>
+
+          <label>Gender:</label>
+          <select>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+
+          <label>Marital Status:</label>
+          <select>
+            <option>Single</option>
+            <option>Married</option>
+            <option>Separated</option>
+          </select>
+
+          <label>Place of Birth (Province, District, Village):</label>
+          <input type="text" placeholder="Province / District / Village" required>
+
+          <label>Current Residential Area:</label>
+          <input type="text" required>
+
+          <label>Phone Number:</label>
+          <input type="text" required>
+
+          <label>Email (Personal):</label>
+          <input type="email">
+
+          <div class="form-nav-buttons">
+            <span></span>
+            <button type="button" class="btn primary" onclick="nextStep()">Next</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="form-step">
+          <h2>Step 2: Employment Information</h2>
+
+          <label>Company Name:</label>
+          <input type="text" required>
+
+          <label>Department:</label>
+          <input type="text">
+
+          <label>Location:</label>
+          <input type="text" required>
+
+          <label>Company Phone:</label>
+          <input type="text">
+
+          <label>Company Email:</label>
+          <input type="email">
+
+          <h2>Banking Instruction</h2>
+
+          <label>Bank:</label>
+          <input type="text" required>
+
+          <label>Branch:</label>
+          <input type="text" required>
+
+          <label>Account Name:</label>
+          <input type="text" required>
+
+          <label>Account Number:</label>
+          <input type="text" required>
+
+          <div class="form-nav-buttons">
+            <button type="button" class="btn secondary" onclick="prevStep()">Back</button>
+            <button type="button" class="btn primary" onclick="nextStep()">Next</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="form-step">
+          <h2>Step 3: Mode of Loan Repayment</h2>
+
+          <label>Select repayment method:</label>
+          <select required>
+            <option>Bank Card</option>
+            <option>Online Payment</option>
+            <option>SMS Banking</option>
+            <option>Cash Payment</option>
+          </select>
+
+          <div class="form-nav-buttons">
+            <button type="button" class="btn secondary" onclick="prevStep()">Back</button>
+            <button type="button" class="btn primary" onclick="nextStep()">Next</button>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="form-step">
+          <h2>Step 4: Declaration & Submission</h2>
+
+          <p>
+            I <input type="text" placeholder="Your full name" required>
+            do acknowledge that the details provided herein are correct. In the event that I do not
+            repay the loan as agreed, Miwan Finance will recoup the amount I owe including the 20%
+            penalty through LEGAL PROCESS.
+          </p>
+
+          <label>Applicant's Signature:</label>
+          <input type="text" placeholder="Type your full name as signature" required>
+
+          <label>Date:</label>
+          <input type="date" required>
+
+          <p class="note">
+            * Loan Amount and Interest:<br>
+            1) Less than K5,000.00 – 25% Interest<br>
+            2) More than K5,000.00 – 30% Interest
+          </p>
+
+          <div class="form-nav-buttons">
+            <button type="button" class="btn secondary" onclick="prevStep()">Back</button>
+            <button type="submit" class="btn primary">Submit Application</button>
+          </div>
+        </div>
+
+      </form>
+
+      <!-- Right side: loan requirements -->
+      <aside class="apply-side">
+        <h2>Loan Requirements</h2>
+
+        <h3>New Clients</h3>
+        <p>Please ensure you have the following documents ready:</p>
+        <ul>
+          <li>Two (2) Current Payslips</li>
+          <li>Employment Confirmation Letter</li>
+          <li>Current Bank Statement (One Month)</li>
+          <li>Signed Statutory Declaration Form</li>
+          <li>Work ID (Colour Copy)</li>
+        </ul>
+
+        <h3>Existing Clients</h3>
+        <p>Requirements for existing Miwan Finance clients may be simpler but generally include:</p>
+        <ul>
+          <li>Latest Current Payslip</li>
+          <li>Updated Bank Statement (One Month)</li>
+          <li>Work ID (Colour Copy)</li>
+         
+
+        <p class="note">
+          Final requirements will be confirmed by Miwan Finance during assessment.
+        </p>
+      </aside>
+
+    </div> <!-- end .apply-layout -->
+
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Miwan Finance Company. All rights reserved.
+</footer>
+
+<script>
+  // Multi-step form logic with progress bar + confirmation
+  let currentStep = 0;
+  const steps = document.querySelectorAll('.form-step');
+  const stepLabels = document.querySelectorAll('.step-labels span');
+  const progressBar = document.getElementById('progressBar');
+  const form = document.querySelector('.loan-form');
+  const confirmationBox = document.getElementById('confirmation');
+
+  function updateProgress() {
+    const total = steps.length;
+    const percent = ((currentStep + 1) / total) * 100;
+    if (progressBar) {
+      progressBar.style.width = percent + '%';
+    }
+    stepLabels.forEach((span, i) => {
+      span.classList.toggle('current', i === currentStep);
+    });
+  }
+
+  function showStep(index) {
+    if (index < 0 || index >= steps.length) return;
+    steps[currentStep].classList.remove('active');
+    steps[index].classList.add('active');
+    currentStep = index;
+    updateProgress();
+  }
+
+  function nextStep() {
+    showStep(currentStep + 1);
+  }
+
+  function prevStep() {
+    showStep(currentStep - 1);
+  }
+
+  // Expose to inline onclick
+  window.nextStep = nextStep;
+  window.prevStep = prevStep;
+
+  // Initial progress setup
+  updateProgress();
+
+  // Interest display logic
+  const amountInput = document.getElementById('amountApplied');
+  const interestDisplay = document.getElementById('interestRateDisplay');
+
+  if (amountInput && interestDisplay) {
+    amountInput.addEventListener('input', function () {
+      const amount = parseFloat(this.value);
+      if (!amount) {
+        interestDisplay.textContent = "";
+        return;
+      }
+      if (amount < 5000) {
+        interestDisplay.textContent = "Interest: 25% (Less than K5,000)";
+      } else {
+        interestDisplay.textContent = "Interest: 30% (More than K5,000)";
+      }
+    });
+  }
+
+  // Form submission: show confirmation instead of reload
+  if (form && confirmationBox) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      form.style.display = 'none';
+      confirmationBox.classList.remove('hidden');
+    });
+  }
+</script>
+
+</body>
+</html>

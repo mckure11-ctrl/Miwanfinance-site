@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Miwan Finance Company | About Us</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HERO SECTION (SHARED ACROSS ALL PAGES) ================= -->
+<header class="hero">
+  <div class="hero-flex">
+    <div class="hero-left">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="hero-logo-big">
+    </div>
+
+    <div class="hero-right">
+      <h1>Miwan Finance</h1>
+      <p>Simple, transparent and flexible finance solutions for Papua New Guineans. Our Clients, Our Treasure</p>
+
+      <div class="hero-buttons">
+        <a href="products.html" class="btn primary">View Loan Types</a>
+        <a href="apply.html" class="btn secondary">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAVIGATION (SHARED ACROSS ALL PAGES) ================= -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="nav-logo-img">
+      <span>Miwan Finance</span>
+    </div>
+
+    <!-- Mobile menu toggle -->
+    <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+    <!-- Navigation links -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Loan Types</a>
+      <a href="about.html" class="active">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="tools.html">Tools</a>
+      <a href="contact.html">Contact</a>
+      <a href="apply.html">Apply</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  const body = document.body;
+
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    body.classList.toggle('nav-open');
+  });
+</script>
+
+<!-- ================= PAGE CONTENT ================= -->
+<div class="page-wrapper">
+  <div class="card-page">
+
+    <section>
+      <h2>Who We Are</h2>
+      <p>
+        Miwan Finance Company was established to provide accessible and responsible lending
+        solutions for everyday Papua New Guineans. We support individuals, families and small
+        businesses who need reliable credit to manage important expenses and pursue opportunities.
+      </p>
+    </section>
+
+    <section>
+      <h2>Our Mission & Values</h2>
+      <ul>
+        <li><strong>Mission:</strong> To deliver fast, fair and transparent finance services that help our clients progress.</li>
+        <li><strong>Integrity:</strong> We aim to deal honestly with all clients, partners and staff.</li>
+        <li><strong>Respect:</strong> We recognise different backgrounds and challenges across PNG communities.</li>
+        <li><strong>Responsibility:</strong> We promote lending that clients can realistically afford to repay.</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  &copy; 2025 Miwan Finance Company. All rights reserved.
+</footer>
+
+</body>
+</html>

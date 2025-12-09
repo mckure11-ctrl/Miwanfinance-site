@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Miwan Finance Company | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-flex">
+    <div class="hero-left">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="hero-logo-big">
+    </div>
+
+    <div class="hero-right">
+      <h1>Miwan Finance</h1>
+      <p>Simple, transparent and flexible finance solutions for Papua New Guineans. Our Clients, Our Treasure</p>
+
+      <div class="hero-buttons">
+        <a href="products.html" class="btn primary">View Loan Types</a>
+        <a href="apply.html" class="btn secondary">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="nav-logo-img">
+      <span></span>
+    </div>
+
+    <!-- Mobile menu toggle -->
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <!-- Navigation links -->
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="products.html">Loan Types</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="tools.html">Tools</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  const body = document.body;
+
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    body.classList.toggle('nav-open');
+  });
+</script>
+
+<div class="page-wrapper">
+  <div class="card-page">
+
+    <!-- Existing home sections below -->
+
+    <section>
+      <h2>Welcome to Miwan Finance</h2>
+      <p>
+        Miwan Finance provides one-off and flexible loan solutions to support salary earners/wage earners
+        and families across Papua New Guinea. Our focus is on fast processing, clear conditions and
+        responsible lending.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why Choose Miwan Finance?</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Fast Processing</h3>
+          <p>Quick assessment and approval once all required documents are provided.</p>
+        </div>
+        <div class="card">
+          <h3>Transparent Fees</h3>
+          <p>Clear interest and charges. No hidden conditions.</p>
+        </div>
+        <div class="card">
+          <h3>Friendly Support</h3>
+          <p>Our team is ready to assist you at each step of your loan application.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>How It Works</h2>
+      <ol>
+        <li>Check the <a href="products.html">loan types</a> and basic requirements.</li>
+        <li>Use the tools page to estimate repayments and read our FAQs.</li>
+        <li>Apply online using our loan application form or download the form and bring it in.</li>
+      </ol>
+    </section>
+
+    <!-- ===== HOME: KEY METRICS STRIP ===== -->
+    <section class="home-stats">
+      <div class="stat-card">
+        <div class="stat-icon">ID</div>
+        <div>
+          <div class="stat-value">15K+</div>
+          <div class="stat-label">Active Loaners</div>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">YE</div>
+        <div>
+          <div class="stat-value">10+ yrs</div>
+          <div class="stat-label">Industry Experience</div>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">GE</div>
+        <div>
+          <div class="stat-value">Fast Access</div>
+          <div class="stat-label">Government Employee Loans</div>
+        </div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">PE</div>
+        <div>
+          <div class="stat-value">Flexible</div>
+          <div class="stat-label">Private Sector Employee Loans</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOME: SAME-DAY APPROVAL ===== -->
+    <section class="home-approval">
+      <h2>Same-Day Personal Loan Approval</h2>
+      <p class="approval-intro">
+        Miwan Finance helps hard-working Papua New Guineans access quick, responsible finance with
+        simple requirements, transparent conditions and flexible repayment options.
+      </p>
+
+      <ul class="approval-points">
+        <li>For all Government employees on confirmed payroll.</li>
+        <li>Fast approvals for Private Sector employees with stable employment.</li>
+        <li>Assessment based on <strong>significant net salary</strong> so you can borrow safely.</li>
+      </ul>
+
+      <a href="apply.html" class="btn btn-bubble-cta">
+        Apply in minutes
+      </a>
+    </section>
+
+    <!-- ===== HOME: LOAN CRITERIA + SUPPORTING DOCUMENTS ===== -->
+    <section class="home-tools-strip">
+      <!-- LEFT: Loan Criteria -->
+      <div class="home-tools-item home-tools-green">
+        <h3>Loan Criteria</h3>
+        <ul class="home-criteria-list">
+          <li>Government or Private Sector employee with regular salary.</li>
+          <li>Employed on permanent or long-term contract with a recognised employer.</li>
+          <li>Paid through a commercial bank account in Papua New Guinea.</li>
+          <li>Minimum net salary after deductions meets Miwan Finance policy.</li>
+          <li>No active default or serious arrears with Miwan Finance or other lenders.</li>
+        </ul>
+        <a href="apply.html#criteria" class="btn btn-outline btn-green">
+          Apply in minutes
+        </a>
+      </div>
+
+      <!-- RIGHT: Supporting Documents -->
+      <div class="home-tools-item home-tools-green">
+        <h3>Supporting Documents</h3>
+        <ul class="home-criteria-list">
+          <li>Two (2) current payslips.</li>
+          <li>Employment confirmation letter.</li>
+          <li>Current bank statement (one month).</li>
+          <li>Signed Statutory Declaration Form.</li>
+          <li>Colour copy of your Work ID.</li>
+        </ul>
+        <a href="apply.html#documents" class="btn btn-outline btn-green">
+          Apply in minutes
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== HOME: BRANCH LOCATOR (same as Contact, now on Home) ===== -->
+    <section class="branches-section">
+      <h2>Our Branches Across Papua New Guinea</h2>
+      <p>Select a branch to see its location and contact details on the map.</p>
+
+      <div class="branches-layout">
+        <!-- LEFT: vertical branch list -->
+        <div class="branch-selector">
+          <div class="branch-buttons-vertical">
+            <button class="branch-btn branch-btn-home active" data-branch="pom">
+              <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+              Port Moresby
+            </button>
+            <button class="branch-btn branch-btn-home" data-branch="lae">
+              <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+              Lae Head Office
+            </button>
+            <button class="branch-btn branch-btn-home" data-branch="hagen">
+              <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+              Mt Hagen
+            </button>
+            <button class="branch-btn branch-btn-home" data-branch="kimbe">
+              <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+              Kimbe
+            </button>
+            <button class="branch-btn branch-btn-home" data-branch="kokopo">
+              <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+              Kokopo
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT: map + pin + info box -->
+        <div class="map-container">
+          <img src="image1/png-map-yellow.png" class="png-map-yellow" alt="Papua New Guinea Map">
+
+          <!-- Pin that jumps to each branch -->
+          <div id="home-map-pin" class="map-pin"></div>
+
+          <!-- Info box that moves near pin -->
+          <div id="home-map-info-box" class="map-info-box">
+            <h3>Port Moresby</h3>
+            <p>
+              Steamships Compund, Building 02, Unit 8 upstairs, Lot 33<br>
+              Port Moresby, NCD<br>
+              Phone:
+              <a href="tel:+67572790348">(+675) 72790348</a> /
+              <a href="tel:+67577170555">(+675) 77170555</a><br>
+              Email:
+              <a href="mailto:miwanpom@gmail.com">miwanpom@gmail.com</a>
+            </p>
+          </div>
+
+          <div class="map-legend">
+            <img src="images/icon-location.png" alt="" class="branch-pin-icon">
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      // Branch locator data for HOME PAGE
+      // Positions are approximate percentages on the PNG map image
+      const branchInfoHome = {
+        pom: {
+          name: "Port Moresby",
+          address: "Steamships Compund, Building 02, Unit 8 upstairs, Lot 33<br>Port Moresby, NCD",
+          phone: ["72790348", "77170555"],
+          email: "miwanpom@gmail.com",
+          top: "78%",
+          left: "42%"
+        },
+        lae: {
+          name: "Lae Head Office",
+          address: "8th Street, Panu Building, Unit 4 Upstairs<br>Lae City, Morobe Province",
+          phone: ["70995434", "76110711"],
+          email: "miwanfinance@gmail.com",
+          top: "47%",
+          left: "36%"
+        },
+        hagen: {
+          name: "Mt Hagen",
+          address: "Wamp Nga Haus, Upstairs Unit 8D<br>Mt Hagen, Western Highlands Province",
+          phone: ["74276599", "77592296"],
+          email: "miwanmthagen@gmail.com",
+          top: "38%",
+          left: "22%"
+        },
+        kimbe: {
+          name: "Kimbe",
+          address: "Kisere Hall, Unit 1, Sec. 11, Lot 45<br>Kimbe, West New Britain Province",
+          phone: ["71694483", "83099188"],
+          email: "miwanfinance415@gmail.com",
+          top: "37%",
+          left: "55%"
+        },
+        kokopo: {
+          name: "Kokopo",
+          address: "Marau Haus, Room 1, Lot 10, Sec. 09<br>Kokopo, East New Britain Province",
+          phone: ["70082194", "77942498"],
+          email: "miwanfinance@gmail.com",
+          top: "30%",
+          left: "69%"
+        }
+      };
+
+      const branchButtonsHome = document.querySelectorAll('.branch-btn-home');
+      const mapInfoBoxHome = document.getElementById('home-map-info-box');
+      const mapPinHome = document.getElementById('home-map-pin');
+
+      function updateBranchHome(key) {
+        const info = branchInfoHome[key];
+        if (!info) return;
+
+        // Move map pin
+        mapPinHome.style.top = info.top;
+        mapPinHome.style.left = info.left;
+
+        // Restart pin pop animation
+        mapPinHome.classList.remove('pop');
+        void mapPinHome.offsetWidth;
+        mapPinHome.classList.add('pop');
+
+        // Move info box above pin
+        mapInfoBoxHome.style.top = info.top;
+        mapInfoBoxHome.style.left = info.left;
+
+        // Build clickable phone links
+        const phoneLinks = info.phone
+          .map(num => `<a href="tel:+675${num}">(+675) ${num}</a>`)
+          .join(" / ");
+
+        // Insert content
+        mapInfoBoxHome.innerHTML = `
+          <h3>${info.name}</h3>
+          <p>
+            ${info.address}<br>
+            Phone: ${phoneLinks}<br>
+            Email: <a href="mailto:${info.email}">${info.email}</a>
+          </p>
+        `;
+      }
+
+      // Click events
+      branchButtonsHome.forEach(btn => {
+        btn.addEventListener('click', () => {
+          branchButtonsHome.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          updateBranchHome(btn.dataset.branch);
+        });
+      });
+
+      // Load default branch
+      updateBranchHome("pom");
+    </script>
+
+    <!-- Need Help section at bottom of Home page -->
+    <section id="need-help">
+      <h2>Need Help with Your Loan?</h2>
+      <p>
+        If you have questions about loan requirements or how to apply,
+        please <a href="contact.html">contact the Miwan Finance team</a> for assistance.
+      </p>
+    </section>
+
+    <!-- ===== HOME: LATEST BLOGS & AUTO-SCROLL SLIDER ===== -->
+    <section class="home-blog-preview bubble-bg">
+      <div class="bubble-overlay"></div>
+
+      <h2>Latest Blogs and Posts</h2>
+      <p class="blog-intro">
+        Stay informed with tips on salary management, responsible borrowing and updates from Miwan Finance branches nationwide.
+      </p>
+
+      <!-- Auto-scrolling horizontal blog slider -->
+      <div class="blog-slider">
+        <div class="blog-track">
+          <!-- Card 1 -->
+          <article class="blog-card">
+            <h3>How to Prepare Your Payslips for Faster Loan Approval</h3>
+            <p>
+              Learn the simple checklist Miwan Finance uses when assessing your payslips and bank statements.
+            </p>
+            <span class="blog-meta">Branch: Lae • 3 min read</span>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="blog-card">
+            <h3>Government Employee Loans: What You Need to Know</h3>
+            <p>
+              A quick guide for public servants on net salary, deductions and safe borrowing limits.
+            </p>
+            <span class="blog-meta">Branch: Port Moresby • 4 min read</span>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="blog-card">
+            <h3>Managing Your Salary in Tough Economic Times</h3>
+            <p>
+              Practical tips to stretch your fortnight, avoid unnecessary debt and plan for emergencies.
+            </p>
+            <span class="blog-meta">Miwan Finance • 5 min read</span>
+          </article>
+
+          <!-- DUPLICATES for seamless scrolling -->
+          <article class="blog-card">
+            <h3>How to Prepare Your Payslips for Faster Loan Approval</h3>
+            <p>
+              Learn the simple checklist Miwan Finance uses when assessing your payslips and bank statements.
+            </p>
+            <span class="blog-meta">Branch: Lae • 3 min read</span>
+          </article>
+
+          <article class="blog-card">
+            <h3>Government Employee Loans: What You Need to Know</h3>
+            <p>
+              A quick guide for public servants on net salary, deductions and safe borrowing limits.
+            </p>
+            <span class="blog-meta">Branch: Port Moresby • 4 min read</span>
+          </article>
+
+          <article class="blog-card">
+            <h3>Managing Your Salary in Tough Economic Times</h3>
+            <p>
+              Practical tips to stretch your fortnight, avoid unnecessary debt and plan for emergencies.
+            </p>
+            <span class="blog-meta">Miwan Finance • 5 min read</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Miwan Finance Company. All rights reserved.
+</footer>
+
+</body>
+</html>
+

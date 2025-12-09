@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Miwan Finance | Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="sub-hero">
+  <h1>Contact Miwan Finance</h1>
+  <p>Talk to our team about loans, requirements or your application status.</p>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="nav-logo-img">
+      <span></span>
+    </div>
+
+    <!-- Mobile menu toggle -->
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <!-- Navigation links -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Loan Types</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="tools.html">Tools</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  const body = document.body;
+
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    body.classList.toggle('nav-open');
+  });
+</script>
+
+
+<div class="page-wrapper">
+  <div class="card-page">
+
+    <!-- TOP: CONTACT DETAILS + FORM -->
+    <div class="contact-layout">
+
+      <!-- LEFT: CONTACT DETAILS -->
+      <section class="contact-details">
+        <h2>Get in Touch</h2>
+        <p>You can reach Miwan Finance using the details below.</p>
+
+        <div class="contact-card">
+          <h3>Head Office</h3>
+          <p>
+            Miwan Finance<br>
+            <!-- Edit these with real address -->
+            Section 06, Allotment 13, 8th Street, Panu Building - Upstairs Unit 4<br>
+            Lae, MP, Papua New Guinea
+          </p>
+        </div>
+
+        <div class="contact-card">
+  <h3>Phone & Email</h3>
+  <p>
+    <!-- Replace with real numbers -->
+    <strong>Phone:</strong> (+675) 70995435 / 76110711<br>
+    <strong>Email:</strong> miwanfinance@gmail.com
+  </p>
+
+  <div class="social-icons">
+    <!-- Email -->
+    <a href="mailto:miwanfinance@gmail.com">
+      <img src="image1/icon-email.png" alt="Email Miwan Finance">
+    </a>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/67570995435/76110711" target="_blank">
+      <img src="image1/icon-whatsapp.png" alt="">
+    </a>
+
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/company/miwan-finance" target="_blank">
+      <img src="image1/icon-linkedin.png" alt="">
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/miwanfinance" target="_blank">
+      <img src="image1/icon-facebook.png" alt="">
+    </a>
+
+    <!-- Twitter / X -->
+    <a href="https://x.com/miwanfinance" target="_blank">
+      <img src="image1/icon-twitter.png" alt="">
+    </a>
+  </div>
+</div>
+
+<div class="contact-card business-hours-card">
+  <h3>Business Hours</h3>
+  <p>
+    Monday – Friday: 8:00am – 4:00pm<br>
+    Saturday: Closed<br>
+    Sunday & Public Holidays: Closed
+  </p>
+</div>
+
+      </section>
+
+      <!-- RIGHT: CONTACT FORM -->
+      <section class="contact-form">
+        <h2>Send Us a Message</h2>
+        <p>Use this form for general enquiries, questions on loan requirements, or feedback.</p>
+
+        <form>
+          <div class="two-col">
+            <div>
+              <label for="name">Full Name:</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div>
+              <label for="phone">Phone Number:</label>
+              <input type="text" id="phone" name="phone" required>
+            </div>
+          </div>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email">
+
+          <label for="topic">Enquiry Type:</label>
+          <select id="topic" name="topic">
+            <option>General Question</option>
+            <option>New Loan Enquiry</option>
+            <option>Existing Loan / Repayments</option>
+            <option>Loan Requirements</option>
+            <option>Feedback or Complaint</option>
+          </select>
+
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn primary">Send Message</button>
+
+          <p class="note">
+            * This form is for enquiries only. For urgent matters, please call our office directly.
+          </p>
+        </form>
+      </section>
+
+    </div><!-- /.contact-layout -->
+
+    <!-- BRANCH LOCATOR + PNG MAP -->
+    <section class="branches-section">
+      <h2>Our Branches across Papua New Guinea</h2>
+      <p>Select a branch to view its contact details on the map.</p>
+
+      <div class="branches-layout">
+
+        <div class="branch-selector">
+  <div class="branch-buttons-vertical">
+    <!-- Port Moresby first and active -->
+    <button class="branch-btn active" data-branch="pom">
+      <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+      Port Moresby
+    </button>
+
+    <button class="branch-btn" data-branch="lae">
+      <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+      Lae Head Office
+    </button>
+
+    <button class="branch-btn" data-branch="hagen">
+      <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+      Mt Hagen
+    </button>
+
+    <button class="branch-btn" data-branch="kimbe">
+      <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+      Kimbe
+    </button>
+
+    <button class="branch-btn" data-branch="kokopo">
+      <img src="image1/icon-location.png" alt="" class="branch-pin-icon">
+      Kokopo
+    </button>
+  </div>
+</div>
+
+
+        <!-- RIGHT: smaller map with info box -->
+    <div class="map-container">
+  <img src="image1/png-map-yellow.png" class="png-map-yellow" alt="Papua New Guinea Map">
+
+  <!-- Actual pin on the map -->
+  <div id="map-pin" class="map-pin"></div>
+
+  <!-- Floating info box that points to the pin -->
+  <div id="map-info-box" class="map-info-box">
+    <h3>Port Moresby Branch</h3>
+    <p>
+      (Insert Building/Location)<br>
+      Port Moresby, NCD, Papua New Guinea<br>
+      Phone: (+675) XXX XXXX<br>
+      Email: pom@miwanfinance.com
+    </p>
+  </div>
+
+  <!-- Legend under the map -->
+  <div class="map-legend">
+    <img src="images/icon-location.png" alt="" class="branch-pin-icon">
+    <span></span>
+  </div>
+</div>
+
+
+  </div> <!-- /.card-page -->
+</div> <!-- /.page-wrapper -->
+
+<footer>
+  &copy; 2025 Miwan Finance Company. All rights reserved.
+</footer>
+
+<script>
+  // Branch locator data
+  // top/left are positions for the PIN (not the box) in % of the map
+  const branchInfo = {
+    pom: {
+      name: "Port Moresby",
+      address: "Steamships Compound, Building 02, Unit 8 upstairs, Lot 33",
+      cityLine: "Port Moresby, NCD",
+      phones: ["(+675) 72790348", "(+675) 77170555"],
+      emails: ["miwanpom@gmail.com"],
+      top: "78%",
+      left: "42%"
+    },
+    lae: {
+      name: "Lae Head Office",
+      address: "8th Street, Panu Building, Unit 4 Upstairs",
+      cityLine: "Lae City, Morobe Province",
+      phones: ["(+675) 70995434", "(+675) 76110711"],
+      emails: ["miwanfinance@gmail.com"],
+      top: "47%",
+      left: "36%"
+    },
+    hagen: {
+      name: "Mt Hagen",
+      address: "Wamp Nga Haus, Upstairs Unit 8D",
+      cityLine: "Mt Hagen, Western Highlands Province",
+      phones: ["(+675) 74276599", "(+675) 77592296"],
+      emails: ["miwanmthagen@gmail.com"],
+      top: "38%",
+      left: "22%"
+    },
+    kimbe: {
+      name: "Kimbe",
+      address: "Kisere Hall, Unit 1, Sec. 11, Lot 45",
+      cityLine: "Kimbe, West New Britain Province",
+      phones: ["(+675) 71694483", "(+675) 83099188"],
+      emails: ["miwanfinance415@gmail.com"],
+      top: "37%",
+      left: "55%"
+    },
+    kokopo: {
+      name: "Kokopo",
+      address: "Marau Haus, Room 1, Lot 10, Sec. 09",
+      cityLine: "Kokopo, East New Britain Province",
+      phones: ["(+675) 70082194", "(+675) 77942498"],
+      emails: ["miwanfinance@gmail.com"],
+      top: "30%",
+      left: "69%"
+    }
+  };
+
+  const branchButtons = document.querySelectorAll('.branch-btn');
+  const mapInfoBox = document.getElementById('map-info-box');
+  const mapPin = document.getElementById('map-pin');
+
+  // Build clickable HTML for phone + email
+  function buildContactHtml(info) {
+    const phoneLinks = info.phones
+      .map(p => {
+        const telHref = "tel:" + p.replace(/[^\d+]/g, ""); // strip spaces/brackets
+        return `<a href="${telHref}">${p}</a>`;
+      })
+      .join(" / ");
+
+    const emailLinks = info.emails
+      .map(e => `<a href="mailto:${e}">${e}</a>`)
+      .join(" / ");
+
+    return `
+      <h3>${info.name}</h3>
+      <p>
+        ${info.address}<br>
+        ${info.cityLine}<br>
+        Phone: ${phoneLinks}<br>
+        Email: ${emailLinks}
+      </p>
+    `;
+  }
+
+  function updateBranch(key) {
+    const info = branchInfo[key];
+    if (!info) return;
+
+    // Move map pin
+    mapPin.style.top = info.top;
+    mapPin.style.left = info.left;
+
+    // Restart animation
+    mapPin.classList.remove('pop');
+    void mapPin.offsetWidth;
+    mapPin.classList.add('pop');
+
+    // Move info box to pin location
+    mapInfoBox.style.top = info.top;
+    mapInfoBox.style.left = info.left;
+
+    // Insert clickable content
+    mapInfoBox.innerHTML = buildContactHtml(info);
+  }
+
+  // Click events
+  branchButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      branchButtons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      updateBranch(btn.dataset.branch);
+    });
+  });
+
+  // Load default branch
+  updateBranch("pom");
+</script>
+
+
+ 
+
+
+
+

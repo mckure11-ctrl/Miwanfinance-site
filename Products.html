@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Miwan Finance Company | Loan Products</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HERO (SHARED ACROSS PAGES) ================= -->
+<header class="hero">
+  <div class="hero-flex">
+    <div class="hero-left">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="hero-logo-big">
+    </div>
+
+    <div class="hero-right">
+      <h1>Miwan Finance</h1>
+      <p>Simple, transparent and flexible finance solutions for Papua New Guineans. Our Clients, Our Treasure</p>
+
+      <div class="hero-buttons">
+        <a href="products.html" class="btn primary">View Loan Types</a>
+        <a href="apply.html" class="btn secondary">Apply Now</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAVIGATION (SHARED) ================= -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <img src="image1/miwan-logo.png" alt="Miwan Finance Logo" class="nav-logo-img">
+      <span></span>
+    </div>
+
+    <!-- Mobile menu toggle -->
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <!-- Navigation links -->
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Loan Types</a>
+      <a href="about.html">About</a>
+      <a href="blog.html">Blog</a>
+      <a href="tools.html">Tools</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const navToggle = document.querySelector('.nav-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  const body = document.body;
+
+  navToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    body.classList.toggle('nav-open');
+  });
+</script>
+
+<!-- ================= PAGE CONTENT ================= -->
+<div class="page-wrapper">
+  <div class="card-page">
+
+    <section>
+      <h2>Our Key Loan Facilities</h2>
+      <p>
+        The products below are a general guide. Actual terms, interest rates and eligibility criteria
+        will be confirmed when you apply.
+      </p>
+      <div class="cards">
+        <div class="card">
+          <h3>Personal Loan</h3>
+          <p>For school fees, medical costs, household needs and emergencies.</p>
+          <ul>
+            <li>Typical term: 6–24 months</li>
+            <li>Repayments: Monthly / Fortnightly</li>
+            <li>Documentation: ID, payslips, employment letter</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Salary-Secured Loan</h3>
+          <p>For salary earners with repayments through payroll deductions.</p>
+          <ul>
+            <li>Target: Formal sector employees</li>
+            <li>Term: 6–36 months (subject to employer and assessment)</li>
+            <li>Repayments: Deducted from salary</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>SME / Business Loan</h3>
+          <p>Working capital and asset finance to support small and medium enterprises.</p>
+          <ul>
+            <li>Security may be required</li>
+            <li>Term based on project and cash flow</li>
+            <li>Purpose: Stock, operations, expansion</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Asset & Vehicle Finance</h3>
+          <p>Finance for vehicles and productive assets used to generate income.</p>
+          <ul>
+            <li>Secured against vehicle/equipment</li>
+            <li>Possible deposit required</li>
+            <li>Term depends on useful life of asset</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Indicative Product Comparison</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Client Type</th>
+              <th>Term Range</th>
+              <th>Repayment Frequency</th>
+              <th>Key Use</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Personal Loan</td>
+              <td>Individuals</td>
+              <td>6 – 24 months</td>
+              <td>Monthly / Fortnightly</td>
+              <td>School fees, medical, family expenses</td>
+            </tr>
+            <tr>
+              <td>Salary-Secured Loan</td>
+              <td>Salary earners</td>
+              <td>6 – 36 months</td>
+              <td>Aligned with payroll</td>
+              <td>General personal and family needs</td>
+            </tr>
+            <tr>
+              <td>SME / Business Loan</td>
+              <td>Registered SMEs</td>
+              <td>Up to 36 months</td>
+              <td>Monthly</td>
+              <td>Working capital, stock, small projects</td>
+            </tr>
+            <tr>
+              <td>Asset & Vehicle Finance</td>
+              <td>Individuals & SMEs</td>
+              <td>12 – 48 months</td>
+              <td>Monthly</td>
+              <td>Vehicle or equipment purchases</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">
+        * Details are indicative only and may change. Please contact Miwan Finance for current terms.
+      </p>
+    </section>
+
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Miwan Finance Company. All rights reserved.
+</footer>
+
+</body>
+</html>
